@@ -7,5 +7,17 @@
     "name": "Froggy Frog Games"
   },
   "homepage": "https://mealgraph.ai",
-  "privacyPolicyUrl": "https://mealgraph.ai/privacy-policy/"
+  "repository": "https://github.com/gavriktonio/meal-graph-claude",
+  "documentationUrl": "https://github.com/gavriktonio/meal-graph-claude#readme",
+  "keywords": [
+    "nutrition",
+    "food",
+    "meal logging",
+    "nutrients",
+    "NEVO",
+    "CIQUAL"
+  ],
+  "privacyPolicyUrl": "https://mealgraph.ai/privacy-policy/",
+  "termsOfServiceUrl": "https://mealgraph.ai/tos/",
+  "supportUrl": "https://mealgraph.ai/support/"
 }
